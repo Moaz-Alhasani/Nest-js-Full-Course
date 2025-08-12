@@ -1,0 +1,11 @@
+npm i @types/node --save-dev 
+nest g resource test
+npm i --save class-validator class-transformer
+npm i @nestjs/typeorm pg typeorm
+npm i @nestjs/jwt passport passport-jwt bcrypt
+npm i @types/passport-jwt @types/bcrypt -D 
+npm i @nestjs/passport
+npm i --save @nestjs/throttler  
+npm i @nestjs/cache-manager cache-manager 
+npm i @nestjs/config @nestjs/platform-express cloudinary multer streamifier
+npm i @types/express @types/multer
